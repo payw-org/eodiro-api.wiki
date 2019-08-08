@@ -1,3 +1,5 @@
-## URL
+## Dist
 
-[eodiro API Document](https://documenter.getpostman.com/view/7378097/SVYtMHWp)
+## Dev
+
+[Dev eodiro API](https://documenter.getpostman.com/view/7378097/SVYtMHWp)
