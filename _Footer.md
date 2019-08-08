@@ -1,0 +1,1 @@
+Copyright ©️ 2019 PAYW.org | [Contact](mailto:contact@payw.org)
